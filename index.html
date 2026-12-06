@@ -701,7 +701,7 @@ function gtev(){if(typeof gtag!=='undefined')gtag('event','conversion',{'send_to
 function goWa(){gtev();window.open(WA,'_blank')}
 function goBuy(){gtev();window.open(BUY,'_blank')}
 function goProd(url){gtev();window.open(url,'_blank')}
-function goWaProd(name){gtev();window.open(WA+'&text='+encodeURIComponent('Hola, me interesa el producto '+name+' de Fuxion 🌿'),'_blank')}
+function goWaProd(name){gtev();window.open(WA+'?text='+encodeURIComponent('Hola, me interesa el producto '+name+' de Fuxion 🌿'),'_blank')}
 
 const PRODUCTS = [
   {id:'prunex1',     name:'Prunex 1',         cat:'base',    lbl:'Sistema Base',    badge:'⭐ #1 Más vendido', desc:'Estreñimiento · Colon · Hinchazón · Tránsito lento', price:'76.00', top:true},
